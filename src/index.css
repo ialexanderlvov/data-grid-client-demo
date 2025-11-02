@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+.data-grid-scroll-hidden {
+	scrollbar-width: none;
+}
+.data-grid-scroll-hidden::-webkit-scrollbar {
+	display: none;
+}
